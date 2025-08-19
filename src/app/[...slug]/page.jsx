@@ -2,12 +2,12 @@ import { notFound } from 'next/navigation';
 import { Hero } from '../../components/Hero.jsx';
 import { Stats } from '../../components/Stats.jsx';
 import { getPageFromSlug } from '../../utils/content.js';
-import { Body } from '../../components/Body.jsx';
+// import { Body } from '../../components/Body.jsx';
 
 const componentMap = {
   hero: Hero,
   stats: Stats,
-  body: Body,
+  // body: Body,
 };
 
 export default async function ComposablePage({ params }) {
