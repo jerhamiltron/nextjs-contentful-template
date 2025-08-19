@@ -1,16 +1,18 @@
 import { notFound } from 'next/navigation';
 import { Hero } from '../components/Hero.jsx';
 import { Stats } from '../components/Stats.jsx';
+import { Body } from '../components/Body.jsx';
 import { getPageFromSlug } from '../utils/content.js';
 
 const componentMap = {
   hero: Hero,
   stats: Stats,
+  body: Body,
 };
 
 export default async function ComposablePage() {
   try {
-    const page = await getPageFromSlug("/");
+    const page = await getPageFromSlug('/');
 
     if (!page) {
       return notFound();
