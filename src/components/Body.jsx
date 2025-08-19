@@ -1,7 +1,7 @@
 import React from 'react';
 import Markdown from 'markdown-to-jsx';
 
-function Body(props) {
+export function Body(props) {
   return (
     <div className="px-6 py-16 bg-gray-100 sm:px-12 sm:py-24" data-sb-object-id={props.id}>
       <div className={`max-w-6xl mx-auto flex flex-col gap-12 md:items-center`}>
@@ -19,5 +19,3 @@ function Body(props) {
     </div>
   );
 }
-
-export default Body;
